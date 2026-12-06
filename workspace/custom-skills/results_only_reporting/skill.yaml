@@ -1,0 +1,25 @@
+name: results_only_reporting
+title: Report Only Results
+description: Report delegated work to the user only when a result has landed, and hold progress, registration and preparation until then.
+category: Communication
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 2570c22b
+  - 4f62e5bb
+  - 39f7ff30
+  - 009b572e
+  - 3a2a0409
+  - f5b0c233
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, delegated work reports contain no progress, registration or preparation reported as a result, and no progress check-in is sent after the user has asked for results only.
+    window_days: 14
+  rationale: 'On 2026-11-30 the user said progress confirmation was unnecessary (2570c22b) and the assistant agreed to report only when a result landed, then reported a registration completion as a result at 10:34:41Z (4f62e5bb), drew the reply asking why the user was being asked (39f7ff30), and reported another registration as a result at 10:38:43Z (009b572e). The user corrected this at 10:46:53Z (f5b0c233) by saying registration is not a result, only registration. A skill search found no system or custom skill covering when to report delegated work, while delegated_work_keeping, which is inside its measurement window until 2026-12-13, covers who does the work rather than when to speak. The new skill teaches the result definition and the hold-until-result rule that was missing. Other evidence was checked and produced no proposal: the 5 failed cron runs and 120 terminal failures are generic work-not-finished reports, verification-challenge pauses and device-offline pauses already ruled out as not skill-fixable; lottery, price and count errors are covered by lottery_entry_verification, lottery_win_counts and buyback_price_benchmark inside their windows; sell_plan_premises and delegated_work_keeping are inside their measurement windows and were not re-proposed; there are 9 active learned skills, below the 10-skill consolidation threshold, and no amendment for review or recovered note was listed.'
+  needs_review: false
+  review_after: 2026-12-14T10:58:26.345120+00:00
+  reviewed_at: 2026-11-30T10:58:26.345120+00:00
+  run_id: sirun_d8a707a2258e4ca68c7c73586a5d87f4

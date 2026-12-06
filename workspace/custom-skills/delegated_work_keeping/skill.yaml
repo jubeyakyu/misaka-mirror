@@ -1,0 +1,25 @@
+name: delegated_work_keeping
+title: Keep Delegated Work With You
+description: Carry out work the user entrusted to you yourself and ask the user only for steps only they can do, so a delegated task never comes back as a question.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - b151967a
+  - assistant-msg-58bb59cc
+  - 790de8e8
+  - 7b7615f9
+  - assistant-msg-d2597882
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  - /home/hatch/workspace/custom-skills/sell_plan_premises/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, delegated tasks contain no scope confirmation question returned to the user after the user entrusted the work, and each delegated answer names the agent steps and the user only steps separately.
+    window_days: 14
+  rationale: 'On 2026-11-29 the user said sell it (b151967a) and the assistant asked back for scope confirmation (assistant-msg-58bb59cc), drawing the correction asking whether the user was the one doing it after the work had been entrusted (790de8e8, 7b7615f9). A skill search for delegated work found no system or custom skill covering keeping delegated work with the agent, while the standing delegation preference is recorded only in the alignment synthesis. Repair for the conflict verdict: the proposal now adds an explicit sell_plan_premises boundary, limiting choose the scope yourself to cases where delegation plus an already confirmed sell or hold classification fixes the scope, and requiring that an unknown classification or item list be asked for as one fact alone, with the assumed list presented for correction before any irreversible sale. Other evidence was checked and produced no proposal: the 120 cron and tool failures are generic work-not-finished reports, verification-challenge pauses and device-offline pauses with no skill-fixable method, the suppressed-handoff candidates are system trigger policy, the 11/29 asset-balance and living-expense gaps are already covered in substance by financial-planning and sell_plan_premises, and the in-store-only notice and points-optimisation items are single instances below the restraint bar. There are 8 active learned skills, so no consolidation is triggered.'
+  needs_review: false
+  review_after: 2026-12-13T11:00:20.244026+00:00
+  reviewed_at: 2026-11-29T11:00:20.244026+00:00
+  run_id: sirun_c54a4c032aac4f3bacc9b4337da261b8

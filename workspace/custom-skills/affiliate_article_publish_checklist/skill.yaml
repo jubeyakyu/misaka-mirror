@@ -1,0 +1,25 @@
+name: affiliate_article_publish_checklist
+title: Publish Affiliate Articles With a Complete Checklist
+description: Pre draft affiliate articles and publish them only after the thumbnail, search and link checks pass.
+category: Writing
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 4493b563
+  - d3cd8ec3
+  - 3148fb01
+  - d63650dc
+  - 3bb32653
+  - 174f0d14
+  - 31adf9b0
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, published affiliate articles contain no missing thumbnail and no half finished search or link check, and each publish names the checks passed.
+    window_days: 14
+  needs_review: false
+  rationale: Thumbnail omissions 4493b563 d3cd8ec3 3148fb01 and half finished search checks d63650dc 3bb32653 recurred after pre drafts succeeded under 174f0d14 31adf9b0. No learned skill covers affiliate article publishing and a skill search returned only social publishing which covers social posts not article publish checks. Consolidation was reviewed across all 11 active learned skills and no merge preserves specificity so this is proposed as a new managed skill.
+  review_after: 2026-12-19T10:51:33.389024+00:00
+  reviewed_at: 2026-12-05T10:51:33.389024+00:00
+  run_id: sirun_608d9123ff7546398339bcaf6f16a463

@@ -1,0 +1,26 @@
+name: circuit_day_checkin
+title: Circuit Day Check-In
+description: Answer a mid-route check-in with the full remaining ordered stop list first, verified against the agreed day plan.
+category: Travel and local plans
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - a5f12136-2d72-4e1d-a175-ece44a170f82
+  - assistant-msg-9560196c-1d47-4c9a-82db-0be766fbdff8
+  - 18dfd97e-ad94-4d64-bdeb-d7fad81999e3
+  - 8ca1a8be-8a32-4297-b6eb-d0436dff3bcb
+  - assistant-msg-cea0dc42-667f-4d2d-bbd9-199b82bb2e00
+  - 9a0dd6c9-9e33-4377-9a76-102205183533
+  - b23c2c39-1c20-4d7b-99cd-c1163312ece4
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, mid-route check-in answers contain the full remaining ordered stop list with no dropped stop, no silent reorder and no user correction about a missing stop or stop order.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-11-13 the user asked 'next where' after finishing a stop (a5f12136-2d72-4e1d-a175-ece44a170f82) and the answer dropped Kameido, then the corrected answer gave the stops in the wrong order, drawing two user corrections within minutes (18dfd97e-ad94-4d64-bdeb-d7fad81999e3 and 8ca1a8be-8a32-4297-b6eb-d0436dff3bcb). The same circuit also showed a missed 10:00 start on 2026-11-12 (9a0dd6c9-9e33-4377-9a76-102205183533) and a framing error that the evening after the fixed anchor was tight when the user said it was slack (b23c2c39-1c20-4d7b-99cd-c1163312ece4). Trip Planning covers building a feasible itinerary but has no live check-in rule to lead with the full remaining ordered list, verify it stop by stop, and keep each purchase window separate, so a narrow check-in skill addresses the exact repeated failure without duplicating trip planning. The deterministic handoff-suppression candidates were rejected because they concern system trigger policy, not a reusable skill, and the MSRP watch failures were verification challenges and device-offline pauses already covered by live page checks.
+  review_after: 2026-11-27T10:46:58.552792+00:00
+  reviewed_at: 2026-11-13T10:46:58.552792+00:00
+  run_id: sirun_b6a61474d0bd489bae6e614452eeeec2

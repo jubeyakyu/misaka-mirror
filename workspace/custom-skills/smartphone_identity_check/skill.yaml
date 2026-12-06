@@ -1,0 +1,23 @@
+name: smartphone_identity_check
+title: Complete a Smartphone-Only Identity Check
+description: Complete a phone-only identity check for a buyer or service, diagnosing camera and microphone permission failures on the exact app or browser surface that opened the check.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - fe936a1a
+  - assistant-msg-77673a11
+  - cab3c736
+  - assistant-msg-c95ec34d
+  - assistant-msg-b3f95c3a
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, smartphone-only identity check attempts contain no fix given for the wrong browser surface, no unverified fallback buyer named, and no user correction about which surface the check opened in.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-11-19 the Homura smartphone-only identity check looped on a camera and microphone blocked error (fe936a1a). The assistant gave successive fixes for the wrong browser surface, then admitted the link had opened in an in-app browser rather than Chrome (assistant-msg-77673a11), and only later reached an overlay diagnosis (cab3c736), while the check stayed unresolved even though Homura was joint top on price at 19200 (assistant-msg-b3f95c3a). It also offered Carnabel as a fallback and then self-corrected that Carnabel takes singles only (assistant-msg-c95ec34d). sell_plan_premises covers whether a buyer is eligible from its terms, and a skill search found no skill covering how to complete a phone-only check or diagnose permission on the exact surface, so a narrow new execution skill addresses the exact failure without re-proposing sell_plan_premises inside its measurement window. Other evidence was checked and produced no proposal: the 120 tool failures are generic work-not-finished reports, device-offline pauses and verification-challenge pauses with no skill-fixable method, the msrp-box-buy-watch failure is a generic unfinished-work report, the 2026-11-18 accuracy rules are unmeasured, the three learned skills are inside their measurement windows, and there are only 3 active learned skills so no consolidation is triggered.'
+  review_after: 2026-12-03T10:55:43.107607+00:00
+  reviewed_at: 2026-11-19T10:55:43.107607+00:00
+  run_id: sirun_9465897be5944e4188374faacc2deb57

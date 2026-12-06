@@ -1,0 +1,21 @@
+name: identifier_lookup
+title: Look Up an Identifier Without Guessing
+description: Find a membership, account or order number from an authoritative source, report it only when the source names it as that number, and copy long identifiers exactly instead of retyping them.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-2a3e0a2e
+  - assistant-msg-92fad367
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, no webhook, channel, application or membership identifier fails with a not found or no match result caused by a dropped or mistyped digit, and every long identifier used is copied or parsed from its source with its digit count checked before use.
+    window_days: 14
+  rationale: 'Consolidation review first: all 13 active learned skills were read. The rainmaker cluster (delegated_work_keeping, results_only_reporting, platform_access_check, profile_privacy_scrub, affiliate_article_publish_checklist), the lottery cluster (lottery_entry_verification, lottery_win_counts, pickup_geography_verification, circuit_day_checkin) and the sell pair (buyback_price_benchmark, sell_plan_premises) each hold distinct triggers, most are still inside their measurement windows, and no merge preserves their specificity, so no consolidation is proposed. The window evidence then shows one uncovered mechanism in a skill whose window has passed. A Discord webhook test returned 404 because the webhook ID digit count did not match the source and a digit had been dropped in visual transcription, and the fix was to open the copied URL and read the service response instead (assistant-msg-2a3e0a2e, assistant-msg-92fad367). The alignment synthesis records the same shape earlier, when two pickup wins rested on a mistyped membership number and were void. identifier_lookup already governs finding the right identifier and rejecting lookalikes, but it says nothing about copying a long identifier exactly once found. This update adds that one section, covering copy or parse instead of retyping, a digit count check before use, and length comparison first on a not found result. Other window incidents produced no proposal: the Lancers and Upwork access failures and the profile age clarification fall inside the platform_access_check and profile_privacy_scrub measurement windows, the Gumroad payout correction was a single incident with a system connector already present, and the cron and tool failures are generic work not finished reports, device offline pauses and verification challenge pauses with no skill fixable method.'
+  needs_review: false
+  review_after: 2026-12-20T10:54:32.461932+00:00
+  reviewed_at: 2026-12-06T10:54:32.461932+00:00
+  run_id: sirun_a8ab4071e67c4beda5e4e07ebcff3e12

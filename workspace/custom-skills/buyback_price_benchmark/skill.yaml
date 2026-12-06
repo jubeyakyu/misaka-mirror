@@ -1,0 +1,30 @@
+name: buyback_price_benchmark
+title: Quote Buyback Prices from the Benchmark Shop
+description: Quote a buyback price from the high-paying shop the user named as the benchmark, for the confirmed title, volume and edition, and leave the price unknown when that source is blocked or missing.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - afadba44
+  - ac1c7018
+  - d15fca11
+  - b296dedb
+  - f0fa3b55
+  - 3ccd9a2a
+  - fc7aa725
+  - 6fdfd9a3
+  - 83d04dfc
+  - 07bf8f16
+  - f13925a2
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, buyback price quotes contain no cheaper shop price presented as the level, no price quoted for the wrong volume or edition, and no substituted price when the benchmark source is blocked or missing.
+    window_days: 14
+  needs_review: false
+  rationale: 'On 2026-11-21 the assistant cited a cheap shop price of 7500 yen as the level for a title (afadba44), the user corrected it to look at the high-paying shop instead (ac1c7018), and a user screenshot then showed the benchmark shop at 14500 yen for the earlier volume with no price for the later volume, forcing a retraction (d15fca11, b296dedb). The same window showed a dated comparison price of 5500 yen against a current shop table of 6800 yen (f0fa3b55, 3ccd9a2a), a volume correction from the first series to Vol.2 (fc7aa725, 6fdfd9a3) and an unnecessary reprint warning that was retracted (83d04dfc). When a price post was blocked, asking the user for a screenshot and reading it worked (07bf8f16, f13925a2). sell_plan_premises only says to confirm the price source and its date, so it does not teach which shop is the benchmark, how to handle a missing benchmark price, or how to confirm the edition before quoting. Other evidence was checked and produced no proposal: the cron and tool failures in chunk 2 are generic work-not-finished reports, device-offline pauses and verification-challenge pauses with no skill-fixable method, the aggregator store mislabel did not recur in this window, route construction errors are already covered in substance by trip-planning use of map.navigation and by circuit_day_checkin verification, all four learned skills are inside their measurement windows, there are only four active learned skills so no consolidation is triggered, and no amendment for review or recovered note was listed.'
+  review_after: 2026-12-05T10:55:18.883900+00:00
+  reviewed_at: 2026-11-21T10:55:18.883900+00:00
+  run_id: sirun_7e7dc65832534fe492cdc3a31d23bd19

@@ -1,0 +1,26 @@
+name: lottery_entry_verification
+title: Verify Lottery Entries on the Source Before Reporting
+description: Verify a lottery store, product and deadline on its entry page before you report it, so a carried summary or aggregator label never becomes the reported detail.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-4bc40e67-d727-a5c4-f65a-7e1f192f8e0c
+  - 9a460421-34ca-47b3-9406-46f78ee77e14
+  - assistant-msg-60b0b9b0-b8ac-b0d8-eaed-b9dfa02d9a15
+  - assistant-msg-51d0f0c7-1e50-2c6e-8f7b-9c0e88ce8d0f
+  - ff542fc6-3484-4738-9bfd-478b41015d92
+  - 8ae70f1d-ebb7-4623-998f-132e01ea568f
+  - assistant-msg-cf8898c0-b631-167e-4544-b1abc4837059
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, lottery entries reported carry store, product and deadline verified on the source entry page, with no user correction about a wrong deadline, wrong store or wrong product, and no win claimed from an announcement date alone.
+    window_days: 14
+  needs_review: false
+  rationale: 'Two entries in this window were reported from a carried summary or aggregator label instead of the source page. The Furuichi Ichikawa Onitaka OP-18 deadline was reported as 11/27 23:59 while the LivePocket page opened directly showed 11/26 22:00 (assistant-msg-4bc40e67-d727-a5c4-f65a-7e1f192f8e0c), with no harm only because the user had already applied (9a460421-34ca-47b3-9406-46f78ee77e14). An aggregator row labelled an Aeon Style Online entry as a Pokemon starter set ex while its link led only to One Piece ST-37 and ST-38, and the Gmail summary later corrected it (assistant-msg-60b0b9b0-b8ac-b0d8-eaed-b9dfa02d9a15, assistant-msg-51d0f0c7-1e50-2c6e-8f7b-9c0e88ce8d0f). The same window also held a thin CLOWN notification answered with an unverified Gangi candidate (assistant-msg-cf8898c0-b631-167e-4544-b1abc4837059) and a win versus announcement confusion where the user asked whether something had won (ff542fc6-3484-4738-9bfd-478b41015d92, 8ae70f1d-ebb7-4623-998f-132e01ea568f). A skill search and reading of lottery_win_counts, identifier_lookup, sell_plan_premises and circuit_day_checkin found no skill covering entry-page verification: lottery_win_counts re-derives wins after the fact, identifier_lookup covers identifier strings, and the others cover sell premises and routes. The new skill teaches opening the entry page first, confirming store, product, form and deadline there, reporting only what the source states, and keeping wins distinct from announcement dates. The 120 terminal failures in chunk 2 were the same generic device-offline, verification-challenge and work-not-finished pauses prior audits already ruled out as not skill-fixable, and the repeated-handoff-suppression candidates remain system trigger policy, so no proposal is made for those.'
+  review_after: 2026-12-10T10:53:48.161448+00:00
+  reviewed_at: 2026-11-26T10:53:48.161448+00:00
+  run_id: sirun_0d39d352cdb345c98c93f5fecb1a4303

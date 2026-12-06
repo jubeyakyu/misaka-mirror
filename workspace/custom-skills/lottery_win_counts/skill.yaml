@@ -1,0 +1,21 @@
+name: lottery_win_counts
+title: Re-derive Lottery Win Counts Before Planning
+description: Re-derive a lottery win total from each win message and application number before you plan pickups or cash, so a stale total never carries into a plan.
+category: Personal planning
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - assistant-msg-ec301c42
+  - assistant-msg-248db6b5
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, lottery win totals in plans match a per-win list rebuilt from user words and screenshots, with no user correction about a miscount, a merged win, or an assumed box form.
+    window_days: 14
+  needs_review: false
+  rationale: The Hadou win total was stated as three, then corrected to four, then five, then six, then seven, with the final total seven boxes for 42000 yen in assistant-msg-ec301c42 and assistant-msg-248db6b5, and the alignment synthesis records the same repeated miscount as a current friction. One win at Futaba Toda stayed unconfirmed as box or loose packs, and wins at the same store for different titles were separate windows. No existing skill teaches rebuilding a win total from application numbers and win messages before stating it; sell_plan_premises covers inventory counts and circuit_day_checkin keeps windows separate, but neither covers this derivation. The new skill teaches rebuilding the list from primary sources, keeping each win separate with its form marked unconfirmed when unknown, and totalling only from the completed list.
+  review_after: 2026-12-09T10:55:43.490970+00:00
+  reviewed_at: 2026-11-25T10:55:43.490970+00:00
+  run_id: sirun_9bea5ffa6de84123a82f4319d9067550

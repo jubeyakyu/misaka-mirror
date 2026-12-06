@@ -1,0 +1,33 @@
+name: sell_plan_premises
+title: Verify Sell Plan Premises First
+description: Verify inventory, availability, transport, packing and buyer eligibility before proposing a plan to raise cash by selling items, so the plan fits what the user can actually do.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 3ceced99
+  - '40482701'
+  - d485bd49
+  - ee3cd6ca
+  - df7c0aea
+  - ff95df1c
+  - 1a03cf17
+  - 500ad136
+  - 09dbca79
+  - a9411b38
+  - '7937e001'
+  - 951b3cd6
+  - assistant-msg-dbcdd8bd
+  - assistant-msg-b742d23b
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, sell and cash-raising plans contain no proposal built on an unverified premise, with no user correction about inventory composition, daytime availability, travel, packing, buyer eligibility, or price timing.
+    window_days: 14
+  needs_review: false
+  rationale: 'Across 2026-11-17 to 2026-11-18 the assistant rebuilt the sell and cash plan several times and the user corrected a premise each time: inventory not yet pinned down (3ceced99), singles better sold by auction than by home-visit buyback (40482701), daytime absence for work (d485bd49), no prior mail buyback experience and no boxes or packing material (ee3cd6ca), tens of boxes rather than one or two (df7c0aea), Pokeca prices crashing with no rise unless out of print (ff95df1c, 1a03cf17), Weiss as the collection centre rather than Pokeca-centred inventory (500ad136), sell-intent Pokeca and One Piece stock with OP-13, OP-14 and EB-05 as the hold group (09dbca79), and buyer eligibility corrected shop by shop, including a residence certificate or My Number requirement (a9411b38), no tape-cut stock at one buyer (7937e001), and a buyer advertised as home-visit (951b3cd6). The alignment synthesis records the same pattern as a current friction. No existing skill covers this method: financial_planning covers reconciling spending and due dates from statements, marketplaces covers resale marketplaces, circuit_day_checkin covers mid-route check-ins, and identifier_lookup covers identifier guessing, so a narrow new skill that verifies inventory, availability, travel, packing, buyer eligibility and price timing before a plan is proposed addresses the exact repeated failure. Other evidence was checked and produced no proposal: the chunk 2 cron and tool failures are generic work-not-finished reports, verification-challenge pauses and device-offline pauses with no skill-fixable method, the deterministic repeated-handoff-suppression candidates concern system trigger policy rather than a reusable skill, both learned skills are inside their measurement windows, and there are only 2 active learned skills so no consolidation is triggered.'
+  review_after: 2026-12-02T10:53:34.027821+00:00
+  reviewed_at: 2026-11-18T10:53:34.027821+00:00
+  run_id: sirun_9b57cfa9234040288af979778e58e500

@@ -1,0 +1,19 @@
+name: pickup_geography_verification
+title: Verify Pickup Geography Before Stating It
+description: Verify the nearest station, floor and building for a known pickup store on an official source before stating any of them in a route or pickup plan.
+category: Travel and local plans
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - ~/dreams/alignment/derived/ALIGNMENT_SYNTHESIS.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, routes and pickup plans state no station, floor or building that was not verified on an official source, and no user correction about a wrong station, floor or building.
+    window_days: 14
+  needs_review: false
+  rationale: 'Four geography details were stated from memory or inference in one night and corrected only after the user pointed them out: the wrong station for Fujimino, the wrong floor for Kids Republic, the wrong building in Kameari, and Toda station instead of Kita-Toda and Musashi-Urawa. No existing skill teaches verifying a station, floor or building for an already chosen pickup store on an official source before stating it, so a narrow new skill addresses the exact repeated failure without duplicating circuit_day_checkin, lottery_entry_verification or place_discovery.'
+  review_after: 2026-12-11T11:01:38.426932+00:00
+  reviewed_at: 2026-11-27T11:01:38.426932+00:00
+  run_id: sirun_467b755b7c5c4cab873a2020f6cdb22f

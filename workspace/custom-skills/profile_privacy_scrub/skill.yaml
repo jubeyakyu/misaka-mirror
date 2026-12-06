@@ -1,0 +1,23 @@
+name: profile_privacy_scrub
+title: Scrub Profiles to Prefecture Only
+description: Scrub gig and affiliate profiles to a generic role and prefecture only location, and verify each platform before you report it clean.
+category: Privacy
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 5d5f92e4
+  - c8ff200c
+  - c3c997fa
+  - 1cb8da0a
+  - 521c7170
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 days after install, profile edits contain no employer name or city level location on any gig or affiliate profile, and each clean claim names the platform checked.
+    window_days: 14
+  needs_review: false
+  rationale: Corrections 5d5f92e4 c8ff200c c3c997fa removed employer and city detail from gig profiles and 1cb8da0a verified the scrub while 521c7170 still showed a city level location on one platform. No learned skill covers profile privacy and a skill search returned only forget and place discovery which do not teach a cross platform profile scrub. Consolidation was reviewed across all 11 active learned skills and no merge preserves specificity so this is proposed as a new managed skill.
+  review_after: 2026-12-19T10:51:33.389024+00:00
+  reviewed_at: 2026-12-05T10:51:33.389024+00:00
+  run_id: sirun_608d9123ff7546398339bcaf6f16a463
