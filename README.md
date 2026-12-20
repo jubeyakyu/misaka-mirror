@@ -31,3 +31,7 @@ fill in your own keys; never commit the filled file.
 `sync.py` copies only whitelisted paths and aborts if the staged tree
 contains secret-shaped filenames, API-key-shaped strings, private keys,
 email addresses, phone numbers, personal markers, or third-party works.
+
+## ai-pipeline
+
+I maintain ai-pipeline, a lightweight open-source Python orchestration tool designed to integrate Claude and other LLM APIs with built-in 5-second throttling, exponential backoff retries, and automated compliance checking. While it is still a growing project below the major download and star thresholds, it fills a practical gap for independent developers and automation builders who need reliable, rate-limit-safe AI workflows without the bloat of heavy frameworks. I actively maintain the codebase and focus on practical reliability, clear configuration, and real-world API stability.
